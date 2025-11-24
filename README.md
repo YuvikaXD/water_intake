@@ -1,89 +1,112 @@
-# water_intake
-## Simple Symptom Checker
+# water intake
+## Simple Water Intake Reminder 
 
-A beginner-friendly Python program that allows users to enter symptoms and receive a basic wellness suggestion based on a simple scoring system.
-This tool is NOT a medical diagnosis, but a small demonstration of conditional logic, user input handling, and basic program structure in Python.
+A beginner-friendly, modular Python project that helps users track their daily water intake.
+The program asks for the user’s name and daily water goal, then tracks glasses consumed while providing motivational messages until the goal is reached.
+
+This project is great for learning:
+
+User input handling
+
+Loops
+
+Validation
+
+Basic program structure and functions
 ## Features
 
-1.Accepts user-entered symptoms (comma-separated)
+Asks the user for their name
 
-2.Calculates a symptom severity score
+Takes a daily water-intake goal (in glasses)
 
-3.Provides basic health guidance based on the score
+Tracks glasses consumed one by one
 
-4.Simple and easy to extend for more symptoms or features
-## how it works
-1.The user enters symptoms such as:
+Provides motivation and progress updates
+
+Congratulates the user upon reaching the goal
+
+## How the Program Works
+1. _get_user_name()
+
+Prompts the user for their name and returns it.
+
+2. get_water_goal()
+
+Asks how many glasses of water the user wants to drink today
+
+Ensures the input is a valid number
+
+Returns the goal as an integer
+
+3. tract_water_intake(name, goal)
+
+(Note: The function name contains a typo but works as written.)
+
+Shows a welcome message with the user’s name and goal
+
+Asks the user to type "yes" each time they drink a glass of water
+
+Tracks progress until the target glasses are reached
+
+Prints motivational messages after each glass
+
+Congratulates the user at completion
+
+4. main()
+
+Displays title banner
+
+Gets name
+
+Gets water goal
+
+Runs the tracking function
+
+##  Running the Program
+Requirements
+
+Python 3.x
+
+Steps
+
+Save your file as water_tracker.py.
+
+Open your terminal or command prompt.
+
+Run the script:
+
+python water_tracker.py
+
+
+Follow on-screen instructions.
+
+##  Example Run
+WATER INTAKE REMINDER
 ```bash
-fever, cough, headache
+Please enter your name.
+Your name: John
 ```
-2.The program converts them to a list and compares each symptom to a predefined set.
-
-3.Each symptom contributes a specific number of points.
-
-4.The final score is displayed with a wellness message.
-## Symptom Scoring
 ```bash
-| Symptom                   | Score |
-| ------------------------- | ----- |
-| fever                     | +2    |
-| cough                     | +2    |
-| body pain                 | +2    |
-| headache                  | +1    |
-| cold / runny nose         | +1    |
-| fatigue / tired           | +1    |
-| sore throat / throat pain | +1    |
+How many glasses of water do you want to drink today?
+Enter number of glasses (example: 8): 5
 ```
-## Wellness Guidance
 ```bash
-| Score Range | Message                                                                              |
-| ----------- | ------------------------------------------------------------------------------------ |
-| 6 or more   | You might be feeling significantly unwell. Consider resting and consulting a doctor. |
-| 3–5         | You may have a mild viral condition or common cold. Rest and stay hydrated.          |
-| 1–2         | Very mild symptoms. Hydrate and rest.                                                |
-| 0           | No noticeable symptoms. You seem okay!                                               |
-
+Hello John! Your goal is to drink 5 glasses of water today
+enter 'yes' each time you drink a glass of water.
 ```
-## How to Run
-
-1.Install Python 3 if not already installed.
-
-2.Save the script (e.g., symptom_checker.py).
-
-3.Run the program:
 ```bash
-python symptom_checker.py
+Did you drink a glass now? (yes/no): yes
+
+Great job John! You have completed 1 of 5 glasses.
+Glasses remaining: 4
+keep going!Stay hydrated
 ```
-4.Enter symptoms when prompted.
+(…continues until all glasses are completed.)
+## Project Structure
+water_tracker.py   # Main program
+README.md          # Documentation
 
-## Example
-
-```bash
-=== Simple Symptom Checker ===
-Enter symptoms separated by commas.
-Example: fever, cough, headache
-
-Enter symptoms: fever, body pain, headache
-
-=== Result ===
-You might be feeling significantly unwell.
-Please rest and consider consulting a healthcare professional.
-
-Note: This is not a medical diagnosis — just a simple Python-based checker.
-```
-## Files Included
-```bash
-symptom_checker.py     # Main program
-README.md              # Project documentation
-```
-## Disclaimer
-
-This program does not diagnose illness.
-It is for educational and demonstration purposes only.
-Always consult a qualified medical professional for health concerns
-
-# AUTHOR
-## YUVIKA MUKHERJEE
+## Author YUVIKA MUKHERJEE
 
 
 
